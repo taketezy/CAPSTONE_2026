@@ -1,0 +1,72 @@
+# Firebase 설정 (API 키 포함)
+lib/firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+
+# 환경변수, 시크릿
+.env
+*.key
+*.pem
+
+# 빌드 결과물 (용량만 차지)
+build/
+.dart_tool/
+.gradle/
+*.g.dart
+*.freezed.dart
+
+# 패키지 (이미 pubspec.yaml로 파악 가능)
+.pub-cache/# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Firebase 보안 파일
+google-services.json
+GoogleService-Info.plist
+# Firebase 연동 시 자동 생성되는 파일, API키가 담겨있으니 일반 사이트에 등록 금지
+lib/firebase_options.dart
+
+# 환경변수 파일
+.env
