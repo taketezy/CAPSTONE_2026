@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Firebase credentials (민감한 파일 - 커밋 금지)
+capstone-cb429-firebase-adminsdk-fbsvc-766ca694be.json
+
+# Local cache files (자동 생성됨)
+local_inventory.json
+local_schedule.json
+
+# Logs
+logs/
+
+# macOS resource fork files
+._*
+.DS_Store
+
+# Screenshots
+스크린샷/
